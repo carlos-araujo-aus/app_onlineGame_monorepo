@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!-- Define el tipo de documento como HTML5 -->
+<html>      <!-- Inicio del documento HTML -->
+    <head>  <!-- Metadatos y enlaces externos -->
+        <meta charset="utf-8" />  <!-- Codificación de caracteres UTF-8 -->
+        <title> 🪨  📃  ✂️</title>  <!-- Título que aparece en la pestaña del navegador -->
+        <link rel="stylesheet" href="./style.css">  <!-- Enlace al archivo CSS para estilos -->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    </head>
+    <body>  <!-- Cuerpo visible de la página -->
+        <section id="Seleccion-jugador">  <!-- Sección para escoger el jugador humano -->
+           
+            <h1 id="titulo1" class="titulo">Rock, Paper, Scissors</h1>  <!-- Título principal en texto -->
+            <h1 id="titulo1" class="titulo">🪨📃✂️</h1>              <!-- Título con emojis del juego -->
+            <h2>Select Your Player</h2>  <!-- Subtítulo indicando acción -->
+
+            <div id="contenedorTarjetas" class="tarjetas">  <!-- Contenedor de tarjetas de selección de jugador -->
+
+                
+
+            </div>
+
+            <button id="boton-jugador">Let's Play!</button>  <!-- Botón para confirmar selección de jugador -->
+        </section>
+
+        <section id="ver-mapa">
+            <h1 id="titulo1" class="titulo">🪨📃✂️</h1>
+            <h3 id="titulo1" class="subtitulo">Move your player around the map</h3> 
+            <canvas id="mapa"></canvas> 
+            <div id="botones-control">
+                <button 
+                ontouchend="detenerMovimiento()" onmouseup="detenerMovimiento()" onmousedown="moverAvatarUp()"
+                ontouchstart="moverAvatarUp()"
+                >Up</button>
+                <div>
+                    <button 
+                    ontouchend="detenerMovimiento()" onmouseup="detenerMovimiento()" onmousedown="moverAvatarLeft()" ontouchstart="moverAvatarLeft()"
+                    >Left</button>
+                    <button 
+                    ontouchend="detenerMovimiento()" onmouseup="detenerMovimiento()" onmousedown="moverAvatarRight()" ontouchstart="moverAvatarRight()" 
+                    >Right</button>
+                    <button 
+                    ontouchend="detenerMovimiento()" onmouseup="detenerMovimiento()" onmousedown="moverAvatarDown()" ontouchstart="moverAvatarDown()"
+                    >Down</button>
+                </div>
+            </div>
+
+
+
+
+        </section>
+
+
+        <section id="Seleccion-ataque">  <!-- Sección para seleccionar el ataque -->
+            <h1 id="titulo1" class="titulo">Rock, Paper, Scissors</h1>  <!-- Repite título para contexto -->
+
+            <h2>Select Your Attack</h2>  <!-- Subtítulo para elegir ataque -->
+
+            <div id="contenedorAtaques" class="tarjetas">  <!-- Contenedor de botones de ataque -->
+                
+
+                
+            </div>
+                
+            <div id="mensajes">  <!-- Contenedor de mensajes dinámicos -->
+                <p id="resultado">Good luck!</p>  <!-- Mensaje inicial de buena suerte -->
+                
+                <section id="Reiniciar">  <!-- Sección oculta para reiniciar el juego -->
+                    <button id="boton-reiniciar">Try again</button>  <!-- Botón para reiniciar -->
+                </section> 
+            </div>
+
+            <div class="ataques">  <!-- Contenedor para mostrar estado de ataques y vidas -->
+                <div class="ataque-del-jugador">  <!-- Panel del jugador -->
+                    <p id="vidas-jugador">0</p>  <!-- Muestra vidas restantes del jugador -->
+                    <p id="imagen-del-jugador"></p>  <!-- Contenedor para la imagen del jugador -->
+                    <p id="nombre-jugador"></p>  <!-- Contenedor para el nombre del jugador -->
+                    <div id="Ataque-Jugador"></div>  <!-- Historial de ataques del jugador -->
+                </div>
+                <div class="ataque-del-enemigo">  <!-- Panel del enemigo -->
+                    <p id="vidas-contrincante">0</p>  <!-- Muestra vidas restantes del contrincante -->
+                    <p id="imagen-del-contrincante"></p>  <!-- Contenedor para la imagen del contrincante -->
+                    <p id="nombre-contrincante"></p>  <!-- Contenedor para el nombre del contrincante -->
+                    <div id="Ataque-Enemigo"></div>  <!-- Historial de ataques del contrincante -->
+                </div>
+            </div>
+        </section>
+        <script src="./codigo1.js"></script>  <!-- Enlace al archivo JavaScript principal -->
+    </body>
+</html>

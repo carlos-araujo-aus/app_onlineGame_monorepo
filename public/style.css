@@ -1,0 +1,259 @@
+/* --- Estilos Generales del Cuerpo --- */
+/*body {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+
+
+}
+
+/* --- Estilos para Elementos con la Clase 'titulo' --- */
+.titulo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #f7d354;
+    width: 100%;
+    max-width: 526px;
+    height: 60px;
+    font-size: 44px;
+    font-family: 'Fredoka One', cursive;
+}
+
+/* --- Estilos para todos los <input> (específicamente los radio buttons) --- */
+input {
+    display: none;
+}
+
+/* --- Estilos para la <label> que sigue INMEDIATAMENTE a un <input> MARCADO (checked) --- */
+input:checked + label {
+    background-color: #DAD2FF;
+    color: #333333;
+}
+
+.BAtaque p, .BAtaque img {
+  pointer-events: none;
+}
+
+/* --- Estilos para Contenedores con la Clase 'tarjetas' --- */
+.tarjetas {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;            
+    padding: 10px;
+}
+
+/* --- Estilos para las Imágenes DENTRO de '.tarjetas' --- */
+.tarjetas img {
+    width: 90px;
+}
+
+/* --- Estilos para las Imágenes DENTRO de '.ataques' --- */
+.ataques img {
+    width: 90px;
+}
+
+
+/* --- Estilos para la Sección con ID 'Seleccion-jugador' --- */
+#Seleccion-jugador {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #f3efff;
+    background-image: linear-gradient(to right, #4f359c, #a190d4);
+    padding: 100px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 24px;
+    overflow: hidden;
+}
+
+/* --- Estilos para Elementos con la Clase 'tarjeta-jugador' (las <label> clicables) --- */
+.tarjeta-jugador {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid #a190d4;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #f7d354;
+    font-family: 'Fredoka One', cursive;
+    font-size: 24px;
+    cursor: pointer;
+    margin: 10px;
+    box-sizing: border-box;
+    flex: 1 1 1 150px;
+    max-width: 240px;
+}
+
+/* --- Estilos para el Botón con ID 'boton-jugador' ("Let's Play!") --- */
+#boton-jugador {
+    color: #f7d354;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 300px;
+    height: 44px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 50px;
+    border: 5px solid #a190d4;
+    font-family: 'Fredoka One', cursive;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* --- Estilos para la Sección con ID 'Seleccion-ataque' --- */
+#Seleccion-ataque {
+    flex-direction: column;
+    align-items: center;
+    color: #f3efff;
+    background-image: linear-gradient(to right, #4f359c, #a190d4);
+    font-family: 'Fredoka One', cursive;
+    overflow: hidden;
+}
+
+/* --- Estilos para Elementos con la Clase 'boton-poder' (Rock, Paper, Scissors) --- */
+.boton-poder {
+    color: #f7d354;
+    background-color: transparent;
+    width: 168px;
+    height: 250px;
+    padding: 0px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin: 28px;
+    border: 5px solid #a190d4;
+    font-family: 'Fredoka One', cursive;
+    font-size: 25px;
+    cursor: pointer;
+    flex: 1 1 1 1 1 150px;
+    max-width: 240px;
+}
+
+/* --- Estilos para el Div con ID 'mensajes' (donde aparece el resultado) --- */
+#mensajes {
+    width: 500px;
+    background: #f7d354;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333333;
+    font-family: 'Fredoka One', cursive;
+    font-size: 30px;
+    border: 2px solid #333333;
+}
+
+/* --- Estilos para el Botón con ID 'boton-reiniciar' ("Try again") --- */
+#boton-reiniciar {
+    border: none;
+    width: 150px;
+    height: 50px;
+    background-color: #f7d354;
+    font-family: 'Fredoka One', cursive;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* --- Estilos para el Contenedor con Clase 'ataques' (que envuelve las áreas del jugador y enemigo) --- */
+.ataques {
+    display: grid;
+    grid-template-columns: 250px 250px;
+    text-align: center;
+    gap: 20px;
+}
+
+/* --- Estilos para los Divs con Clases 'ataque-del-jugador' y 'ataque-del-enemigo' --- */
+.ataque-del-jugador, .ataque-del-enemigo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    gap: 10px;
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid #a190d4;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #f7d354;
+    font-family: 'Fredoka One', cursive;
+    font-size: 24px;
+}
+
+#ver-mapa {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #f3efff;
+    background-image: linear-gradient(to right, #4f359c, #a190d4);
+    padding: 100px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 24px;
+    overflow: hidden;
+
+
+}
+
+#ver-mapa button{
+    color: #f7d354;
+    background-color: transparent;
+    /*display: flex;
+    flex-direction: row;*/
+    justify-content: center;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 10px;
+    border: 5px solid #a190d4;
+    font-family: 'Fredoka One', cursive;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* --- Media Query para Pantallas Pequeñas (Responsividad) --- */
+@media (max-width: 600px) {
+    .ataques {
+        grid-template-columns: 1fr;  /* cada panel ocupa toda la anchura */
+      }
+    .tarjetas {
+        flex-direction: column;
+        align-items: center;
+    }
+    .tarjeta-jugador {
+        width: 100%;
+        max-width: 320px;
+    }
+    #Seleccion-jugador {
+        width: 100%;
+    }
+    #Seleccion-ataque {
+        width: 100%;
+    }
+    #mensajes {
+        width: 90%;
+    }
+    .titulo {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+
+@media (max-width: 300px) {
+    #ver-mapa div{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+}
